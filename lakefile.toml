@@ -1,0 +1,12 @@
+name = "klisse_formalization"
+defaultTargets = ["KlisseProofs"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "KlisseProofs"
+srcDir = "Lean"
+roots = ["PackingArithmetic", "WreathWordLength", "SwitchLengthJump", "LampPacking", "FiniteCreationL2", "Q35Assembly", "CreationExtension", "ComplexCreation", "CosetRegular", "CosetProduct", "CosetNorm", "CosetOperatorNorm", "RegularSubgroupNorm", "BinaryCommutator", "LengthOperatorDomain", "FiniteCharacterNorm", "BinaryLampSign", "WeakStarStates", "ReducedRegularAlgebra", "VectorStates", "ReducedVectorStates", "ReducedLampStates", "ReducedLampAnchor", "StateSpaceCompactness", "SeparatedEvaluations", "ReducedLampObstruction", "Q35RegularSequence", "RegularSelfAdjoint", "Q35StateObstruction", "Q35ConnesMetric", "FreeGrowth", "Q35ConnesGrowth"]
